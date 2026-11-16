@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-09 11:44",
+ "updated": "2026-11-16 11:49",
  "events": [
   {
    "broker": "KB증권",
@@ -199,6 +199,20 @@
   },
   {
    "broker": "NH투자증권",
+   "title": "N2연금저축계좌 연말정산 이벤트",
+   "url": "https://www.nhsec.com/guestGuide/ctmList/eventIngList.action",
+   "start": "2026-11-10",
+   "end": "2026-12-31",
+   "desc": "N2계좌 대상 순입금 100만원 이상 이벤트 신청 고객 추첨 이벤트",
+   "category": "",
+   "source": "공식",
+   "key": "NH투자증권|N2연금저축계좌연말정산이벤트",
+   "kind": "연금저축",
+   "first_seen": "2026-11-16",
+   "stale": false
+  },
+  {
+   "broker": "NH투자증권",
    "title": "26년 IRP 3차 이벤트(연말정산도 IRP로 차곡차곡)",
    "url": "https://www.nhsec.com/guestGuide/ctmList/eventIngList.action",
    "start": "2026-09-01",
@@ -208,20 +222,6 @@
    "source": "공식",
    "key": "NH투자증권|26년IRP3차이벤트연말정산도IRP로차곡차곡",
    "kind": "IRP·퇴직연금",
-   "first_seen": "2026-11-08",
-   "stale": false
-  },
-  {
-   "broker": "대신증권",
-   "title": "중개형 ISA 특판 RP 이벤트",
-   "url": "https://www.daishin.com/g.ds?m=1109&p=12931&v=12831",
-   "start": "2026-10-01",
-   "end": "2026-12-31",
-   "desc": "연 7.0% 60일동안 최대 2,000만원!",
-   "category": "",
-   "source": "공식",
-   "key": "대신증권|중개형ISA특판RP이벤트",
-   "kind": "ISA",
    "first_seen": "2026-11-08",
    "stale": false
   },
@@ -237,6 +237,20 @@
    "key": "대신증권|중개형ISA수수료평생우대",
    "kind": "ISA",
    "first_seen": "2026-11-08",
+   "stale": false
+  },
+  {
+   "broker": "대신증권",
+   "title": "중개형 ISA 특판 RP 앙코르 이벤트",
+   "url": "https://www.daishin.com/g.ds?m=1109&p=12931&v=12831",
+   "start": "2026-11-12",
+   "end": "2026-12-31",
+   "desc": "연 7.0% 60일동안 최대 2,000만원!",
+   "category": "",
+   "source": "공식",
+   "key": "대신증권|중개형ISA특판RP앙코르이벤트",
+   "kind": "ISA",
+   "first_seen": "2026-11-16",
    "stale": false
   },
   {
@@ -604,20 +618,6 @@
    "stale": false
   },
   {
-   "broker": "한국투자증권",
-   "title": "연금저축 온라인 매매수수료 우대 이벤트",
-   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
-   "start": "2024-12-20",
-   "end": "2026-12-31",
-   "desc": "수수료 우대로 든든하니깐 ~ 연금저축 온라인 매매수수료 우대 혜택받아가세요~!",
-   "category": "",
-   "source": "공식",
-   "key": "한국투자증권|연금저축온라인매매수수료우대이벤트",
-   "kind": "연금저축",
-   "first_seen": "2026-11-08",
-   "stale": false
-  },
-  {
    "broker": "NH투자증권",
    "title": "퇴직연금 DC 신규가입 이벤트(2026.10.01~2027.01.31)",
    "url": "https://www.nhsec.com/guestGuide/ctmList/eventIngList.action",
@@ -742,20 +742,48 @@
    "kind": "ISA",
    "first_seen": "2026-11-08",
    "stale": false
+  },
+  {
+   "broker": "키움증권",
+   "title": "퇴직연금_크크펜션",
+   "url": "https://www.kiwoom.com/e/wm/event/evtUserEC260086View",
+   "start": null,
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "배너",
+   "key": "키움증권|퇴직연금크크펜션",
+   "kind": "IRP·퇴직연금",
+   "first_seen": "2026-11-16",
+   "stale": false
+  },
+  {
+   "broker": "키움증권",
+   "title": "퇴직연금IRP_4분기",
+   "url": "https://www.kiwoom.com/e/wm/event/evtUserEC260071View",
+   "start": null,
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "배너",
+   "key": "키움증권|퇴직연금IRP4분기",
+   "kind": "IRP·퇴직연금",
+   "first_seen": "2026-11-16",
+   "stale": false
   }
  ],
  "failures": {},
  "totals": {
   "미래에셋증권": 11,
   "삼성증권": 14,
-  "NH투자증권": 6,
-  "KB증권": 22,
-  "키움증권": 8,
+  "NH투자증권": 8,
+  "KB증권": 21,
+  "키움증권": 10,
   "신한투자증권": 13,
   "토스증권": 0,
-  "하나증권": 10,
-  "대신증권": 21,
-  "한국투자증권": 21
+  "하나증권": 11,
+  "대신증권": 20,
+  "한국투자증권": 20
  },
  "sources": {
   "미래에셋증권": "https://securities.miraeasset.com/hki/hki7000/r05.do",
