@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16 11:49",
+ "updated": "2026-11-23 12:47",
  "events": [
   {
    "broker": "KB증권",
@@ -702,20 +702,6 @@
    "stale": false
   },
   {
-   "broker": "한국투자증권",
-   "title": "ISA중개형 온라인 매매수수료 평생우대",
-   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
-   "start": "2026-06-19",
-   "end": "2027-05-31",
-   "desc": "온라인 국내주식 매매수수료 평생우대 + 공모주 청약 200% 우대혜택 받아가세요 ~!!",
-   "category": "",
-   "source": "공식",
-   "key": "한국투자증권|ISA중개형온라인매매수수료평생우대",
-   "kind": "ISA",
-   "first_seen": "2026-11-08",
-   "stale": false
-  },
-  {
    "broker": "KB증권",
    "title": "IRP 무료 수수료 혜택 이벤트",
    "url": "https://www.kbsec.com/go.able?linkcd=m06090002",
@@ -774,15 +760,15 @@
  ],
  "failures": {},
  "totals": {
-  "미래에셋증권": 11,
+  "미래에셋증권": 10,
   "삼성증권": 14,
-  "NH투자증권": 8,
-  "KB증권": 21,
+  "NH투자증권": 9,
+  "KB증권": 20,
   "키움증권": 10,
   "신한투자증권": 13,
   "토스증권": 0,
-  "하나증권": 11,
-  "대신증권": 20,
+  "하나증권": 12,
+  "대신증권": 19,
   "한국투자증권": 20
  },
  "sources": {
