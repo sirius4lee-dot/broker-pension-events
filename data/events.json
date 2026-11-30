@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23 12:47",
+ "updated": "2026-11-30 13:19",
  "events": [
   {
    "broker": "KB증권",
@@ -55,7 +55,7 @@
    "key": "대신증권|중개형ISA순입금매수이벤트",
    "kind": "ISA",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "신한투자증권",
@@ -111,7 +111,7 @@
    "key": "대신증권|주주를먼저생각하는착한기업에투자하세요",
    "kind": "IRP·퇴직연금",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "KB증권",
@@ -237,7 +237,7 @@
    "key": "대신증권|중개형ISA수수료평생우대",
    "kind": "ISA",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "대신증권",
@@ -251,7 +251,7 @@
    "key": "대신증권|중개형ISA특판RP앙코르이벤트",
    "kind": "ISA",
    "first_seen": "2026-11-16",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "대신증권",
@@ -265,7 +265,7 @@
    "key": "대신증권|IRP이전납입이벤트",
    "kind": "IRP·퇴직연금",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "대신증권",
@@ -279,7 +279,7 @@
    "key": "대신증권|연금저축이전납입이벤트",
    "kind": "연금저축",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "미래에셋증권",
@@ -363,7 +363,7 @@
    "key": "삼성증권|연금퇴직연금IRPDC개인투자용국채이벤트26912월",
    "kind": "IRP·퇴직연금",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "삼성증권",
@@ -377,7 +377,7 @@
    "key": "삼성증권|26년연금저축계좌ETF리츠온라인거래수수료혜택",
    "kind": "연금저축",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "삼성증권",
@@ -391,7 +391,7 @@
    "key": "삼성증권|신규26년중개형ISA평생혜택계좌수수료혜택",
    "kind": "ISA",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "신한투자증권",
@@ -618,6 +618,20 @@
    "stale": false
   },
   {
+   "broker": "한국투자증권",
+   "title": "연금저축 온라인 매매수수료 우대 이벤트",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "start": "2024-12-20",
+   "end": "2026-12-31",
+   "desc": "수수료 우대로 든든하니깐 ~ 연금저축 온라인 매매수수료 우대 혜택받아가세요~!",
+   "category": "",
+   "source": "공식",
+   "key": "한국투자증권|연금저축온라인매매수수료우대이벤트",
+   "kind": "연금저축",
+   "first_seen": "2026-11-30",
+   "stale": false
+  },
+  {
    "broker": "NH투자증권",
    "title": "퇴직연금 DC 신규가입 이벤트(2026.10.01~2027.01.31)",
    "url": "https://www.nhsec.com/guestGuide/ctmList/eventIngList.action",
@@ -643,7 +657,7 @@
    "key": "삼성증권|중개형ISA연금전환이벤트2611271",
    "kind": "ISA / 연금저축",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "삼성증권",
@@ -657,7 +671,7 @@
    "key": "삼성증권|중개형ISA순입금이벤트2611월271월",
    "kind": "ISA",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "삼성증권",
@@ -671,7 +685,7 @@
    "key": "삼성증권|연금IRP연금저축절세FESTA이벤트2611271",
    "kind": "IRP·퇴직연금 / 연금저축",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "삼성증권",
@@ -685,7 +699,7 @@
    "key": "삼성증권|연금DC신규가입이벤트2611271",
    "kind": "IRP·퇴직연금",
    "first_seen": "2026-11-08",
-   "stale": false
+   "stale": true
   },
   {
    "broker": "NH투자증권",
@@ -699,6 +713,20 @@
    "key": "NH투자증권|NH투자증권연금계좌3종개설하기",
    "kind": "연금저축",
    "first_seen": "2026-11-08",
+   "stale": false
+  },
+  {
+   "broker": "한국투자증권",
+   "title": "ISA중개형 온라인 매매수수료 평생우대",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "start": "2026-06-19",
+   "end": "2027-05-31",
+   "desc": "온라인 국내주식 매매수수료 평생우대 + 공모주 청약 200% 우대혜택 받아가세요 ~!!",
+   "category": "",
+   "source": "공식",
+   "key": "한국투자증권|ISA중개형온라인매매수수료평생우대",
+   "kind": "ISA",
+   "first_seen": "2026-11-30",
    "stale": false
   },
   {
@@ -758,15 +786,18 @@
    "stale": false
   }
  ],
- "failures": {},
+ "failures": {
+  "삼성증권": "RuntimeError: frame 'eventguide/event.do' 을 찾지 못함",
+  "대신증권": "RuntimeError: 이벤트 0건 — 페이지 구조가 바뀌었을 수 있음"
+ },
  "totals": {
   "미래에셋증권": 10,
   "삼성증권": 14,
   "NH투자증권": 9,
-  "KB증권": 20,
+  "KB증권": 19,
   "키움증권": 10,
   "신한투자증권": 13,
-  "토스증권": 0,
+  "토스증권": 1,
   "하나증권": 12,
   "대신증권": 19,
   "한국투자증권": 20
