@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 20:52",
+ "updated": "2026-12-07 13:21",
  "events": [
   {
    "broker": "대신증권",
@@ -461,7 +461,7 @@
    "key": "한국투자증권|개인연금대고객이벤트",
    "kind": "연금저축",
    "first_seen": "2026-11-08",
-   "stale": true
+   "stale": false
   },
   {
    "broker": "한국투자증권",
@@ -475,7 +475,7 @@
    "key": "한국투자증권|IRP대고객이벤트",
    "kind": "IRP·퇴직연금",
    "first_seen": "2026-11-08",
-   "stale": true
+   "stale": false
   },
   {
    "broker": "한국투자증권",
@@ -489,7 +489,7 @@
    "key": "한국투자증권|개인연금운용사ETF매수이벤트",
    "kind": "연금저축",
    "first_seen": "2026-11-08",
-   "stale": true
+   "stale": false
   },
   {
    "broker": "한국투자증권",
@@ -503,7 +503,7 @@
    "key": "한국투자증권|퇴직연금운용사ETF매수이벤트",
    "kind": "IRP·퇴직연금",
    "first_seen": "2026-11-08",
-   "stale": true
+   "stale": false
   },
   {
    "broker": "한국투자증권",
@@ -517,7 +517,7 @@
    "key": "한국투자증권|퇴직연금DC신규입금이벤트",
    "kind": "IRP·퇴직연금",
    "first_seen": "2026-11-08",
-   "stale": true
+   "stale": false
   },
   {
    "broker": "한국투자증권",
@@ -531,7 +531,7 @@
    "key": "한국투자증권|연금저축온라인매매수수료우대이벤트",
    "kind": "연금저축",
    "first_seen": "2026-11-30",
-   "stale": true
+   "stale": false
   },
   {
    "broker": "NH투자증권",
@@ -604,6 +604,20 @@
    "stale": true
   },
   {
+   "broker": "한국투자증권",
+   "title": "뱅키스 ISA중개형 이벤트",
+   "url": "https://securities.koreainvestment.com/main/customer/notice/Event.jsp?gubun=i",
+   "start": "2026-12-01",
+   "end": "2027-01-31",
+   "desc": "최대 102만원 + 커피쿠폰 1매 기회",
+   "category": "",
+   "source": "공식",
+   "key": "한국투자증권|뱅키스ISA중개형이벤트",
+   "kind": "ISA",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
    "broker": "NH투자증권",
    "title": "NH투자증권 연금계좌3종 개설하기",
    "url": "https://www.nhsec.com/guestGuide/ctmList/eventIngList.action",
@@ -643,7 +657,7 @@
    "key": "한국투자증권|ISA중개형온라인매매수수료평생우대",
    "kind": "ISA",
    "first_seen": "2026-11-30",
-   "stale": true
+   "stale": false
   },
   {
    "broker": "KB증권",
@@ -700,10 +714,107 @@
    "kind": "IRP·퇴직연금",
    "first_seen": "2026-11-16",
    "stale": false
+  },
+  {
+   "broker": "토스증권",
+   "title": "토스증권, 연금저축 이벤트…3년간 '순입금액의 1%' 지급",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xMnRwTUpsZnAzdWtFbmU0RkZHYno5SU9IdlVoQ0hReGVkYVdvcFdLNENSb0h0ckdtLTJfZEw1THNqVlloQ0tDNnk2Z0tBTjR0WVVrQWYyN0tvYlXSAWBBVV95cUxPSDVMU0Z5eUgtYnoxWGZwRXVmWnYzWEpOYW9PNjVHbVIwaWlIbXJxdTlWSmk0cFVDX1JzcVpEbFdrZV94YUVWTDVUOHgtbkRKTzh5WE5MNjJkQTFRaUZKRXk?oc=5",
+   "start": "2026-12-04",
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "뉴스",
+   "key": "토스증권|토스증권연금저축이벤트3년간순입금액의1지급",
+   "kind": "연금저축",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "broker": "토스증권",
+   "title": "토스증권, 연금저축 넣으면 3년간 1% 지원 이벤트",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbEJJd3NLak8tTmVVQzNad1Z1SThkLTZBVHVOYnRSakh3dV9xbHZ5Szg1X3hmQ0tQU1hwZ0Y5M0xwMGt3NEhBMGRWSlNWQ3ltVUtYQjdzbWNzUDEtYjM4OW1qUGxhQVMzb3c3WldvRkFTTUFjdGdycFZIbXVwWGRVXw?oc=5",
+   "start": "2026-12-04",
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "뉴스",
+   "key": "토스증권|토스증권연금저축넣으면3년간1지원이벤트",
+   "kind": "연금저축",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "broker": "토스증권",
+   "title": "토스증권, 연금저축계좌 순입금액 1% 지원 이벤트…3년간 혜택",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRENIdWo1QmVoMnp0TUhZTDM1TGRjOC1nNUwzTzJBelJXSTdJZjA3X3dXM0RqVXRKei12azdGMlRkRHlZOW9Dek9Nbm9oek9uRUoxelBjM0VDWjVHQ1Q0d9IBeEFVX3lxTE9UTzYzVGZ0eGdVakp0YWhJR1NaTEt6c2JacWxrX0JfQ2NQdVF6YjBLSG5oM21HckJLWHZsSWFtSUFybVlRWUFvYnd6dHZjWUlRNzBDUDBSNnpRd3ZHNVF1V1JIUHFGcHhWWkhCY2RXWEFUU2xZVG04MQ?oc=5",
+   "start": "2026-12-04",
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "뉴스",
+   "key": "토스증권|토스증권연금저축계좌순입금액1지원이벤트3년간혜택",
+   "kind": "연금저축",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "broker": "토스증권",
+   "title": "토스증권, 3년간 연금저축계좌 순입금액의 1%를 지원하는 이벤트 열어",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvRXNpcFhuNno4a09QTjFPRHRlTEZvSDhzeVFGZnVRTEtyRnRlcUlycWJYWGJ5RnF4STN1OEZBaG4zVEVjekJRSVFhaDhZdHFWbkI3T2xSdU1iYk1iUEgwQzJvWmI1TjJIVnlUOGlINUhUdw?oc=5",
+   "start": "2026-12-04",
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "뉴스",
+   "key": "토스증권|토스증권3년간연금저축계좌순입금액의1를지원하는이벤트열어",
+   "kind": "연금저축",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "broker": "토스증권",
+   "title": "토스증권, 연금저축계좌 지원금 이벤트 실시",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43dnFBcWhrcVBSOTA2T2ZBbUhYUEVTZHNsTmpBV2pZWGNqVnRCWkFhZFZkaXRWNGtJalliSjFRWHRNenRBQ3prMXA2bW9ibGJfcUVJd0FCMVBIVXQ4UllWSXFKWHZnUDZTeVRYR0JGS0LSAXRBVV95cUxNckNveVJqeGhBVkpVMVRwOWt6NmJfclg5cUJtT3BXa21xcWVNaDJ5blFZWUdMaWZGMnBLQ1NxZkRQUjdNV004NEtaNkZ0eGcyN2x5MUJ2QTVNTlc0azJETWU3ZjJXUjNqRnQ3MkZhZ3ltSTlBbA?oc=5",
+   "start": "2026-12-04",
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "뉴스",
+   "key": "토스증권|토스증권연금저축계좌지원금이벤트실시",
+   "kind": "연금저축",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "broker": "토스증권",
+   "title": "토스증권, 연금저축 1% 지원 이벤트 조기 종료… 당초 기한보다 25일 앞당겨",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xb3YzNGlCTFgxQXVjTDhFWDNaV3F4YXJnWlRKY1A1WlVrWHB1LUJKTnZzUkJoZXhQZllmSkdDd0pmNFQyalJld2pXRmN0SUJ0M2xmajFaUU43RUZDUmt2X2ktamVHOXlPRVE?oc=5",
+   "start": "2026-12-07",
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "뉴스",
+   "key": "토스증권|토스증권연금저축1지원이벤트조기종료당초기한보다25일앞당겨",
+   "kind": "연금저축",
+   "first_seen": "2026-12-07",
+   "stale": false
+  },
+  {
+   "broker": "토스증권",
+   "title": "토스증권, 연금저축계좌 1% 지원 이벤트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vaXo2NC1BSWhFX2lZRm44c0RGRmNqWldTaDV2MWJXaGZGb1ludkFmcjdaOGJicHdvX3JqbHhta0tabjZsVkJQbWEzcU43Q3ZtV2lVdVh4MG5IcWkzSGMyYkk2X0ZxUTJ6SS04WTBJS3hxYVHSAXZBVV95cUxQODVhSkFVRTRxR203am5yU3doRW4xWEJiWEliUXRFNXRwdk9pX09jZFdPN0Q0dVhrZVNEUURQQjI5eHkxVVR0MWRaazNRUXJMNURUU0dUZlZqZU9XbEVnUGZuLUM0d1lLTHFXR0tvN2NUaG91T1R3?oc=5",
+   "start": "2026-12-04",
+   "end": null,
+   "desc": "",
+   "category": "",
+   "source": "뉴스",
+   "key": "토스증권|토스증권연금저축계좌1지원이벤트",
+   "kind": "연금저축",
+   "first_seen": "2026-12-07",
+   "stale": false
   }
  ],
  "failures": {
-  "한국투자증권": "RuntimeError: 이벤트 0건 — 페이지 구조가 바뀌었을 수 있음",
   "삼성증권": "RuntimeError: frame 'eventguide/event.do' 을 찾지 못함",
   "NH투자증권": "RuntimeError: 이벤트 0건 — 페이지 구조가 바뀌었을 수 있음",
   "대신증권": "RuntimeError: 이벤트 0건 — 페이지 구조가 바뀌었을 수 있음"
@@ -712,13 +823,13 @@
   "미래에셋증권": 9,
   "삼성증권": 14,
   "NH투자증권": 9,
-  "KB증권": 18,
-  "키움증권": 11,
+  "KB증권": 19,
+  "키움증권": 12,
   "신한투자증권": 13,
-  "토스증권": 1,
-  "하나증권": 11,
+  "토스증권": 7,
+  "하나증권": 10,
   "대신증권": 19,
-  "한국투자증권": 20
+  "한국투자증권": 17
  },
  "sources": {
   "미래에셋증권": "https://securities.miraeasset.com/hki/hki7000/r05.do",
